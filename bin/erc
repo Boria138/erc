@@ -446,7 +446,7 @@ extract_by_type()
 			extract_command "tar -xhf" "$arc"
 			;;
 		*)
-			run_7z x -y "$arc" "$@"
+			run_7z x -y $(get_7z_snld) "$arc" "$@"
 			#fatal "Not yet supported extracting of $type archives"
 			;;
 	esac
